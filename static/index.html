@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Career Compass</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<div class="app">
+  <aside class="sidebar" aria-label="Documents">
+    <header class="brand">
+      <div class="logo" aria-hidden="true">◈</div>
+      <div><h1>Career Compass</h1><p>Resume ↔ job fit, grounded in your documents</p></div>
+    </header>
+
+    <div id="demo-banner" class="banner" hidden>Demo mode: no LLM key set, so answers are retrieved excerpts rather than written analysis.</div>
+
+    <section class="panel">
+      <div class="panel-head"><h2>Resume</h2></div>
+      <div id="resume-slot"></div>
+      <label class="drop" id="resume-drop">
+        <input type="file" id="resume-file" accept=".pdf,.docx,.txt,.md" hidden>
+        <strong>Upload resume</strong><span>PDF, DOCX, TXT · drag &amp; drop</span>
+      </label>
+    </section>
+
+    <section class="panel">
+      <div class="panel-head"><h2>Job postings</h2><span class="count" id="job-count"></span></div>
+      <ul id="job-list" class="doclist"></ul>
+      <div class="row">
+        <label class="btn" for="job-file">Upload file</label>
+        <input type="file" id="job-file" accept=".pdf,.docx,.txt,.md" hidden multiple>
+        <button class="btn ghost" id="paste-btn" type="button">Paste text</button>
+      </div>
+    </section>
+
+    <button class="btn link" id="sample-btn" type="button">Load sample data</button>
+    <div id="notices" role="status" aria-live="polite"></div>
+    <footer class="foot"><span id="engine-info"></span></footer>
+  </aside>
+
+  <main class="chat">
+    <div id="messages" class="messages" aria-live="polite">
+      <div class="empty" id="empty">
+        <h2>Ask about fit, gaps and interview prep</h2>
+        <p>Add your resume and one or more job postings, then ask. Refer to postings as <code>Job #1</code>, <code>Job #2</code>… Every claim is cited to a passage you can open.</p>
+        <div class="chips" id="starters"></div>
+      </div>
+    </div>
+    <form id="composer" class="composer" autocomplete="off">
+      <textarea id="question" rows="1" maxlength="1500" placeholder="e.g. What skills am I missing for Job #2?" aria-label="Your question"></textarea>
+      <button class="send" id="send" type="submit" aria-label="Send">Ask</button>
+    </form>
+  </main>
+
+  <aside class="sources" id="sources" aria-label="Source passage" hidden>
+    <div class="sources-head"><h2>Source</h2><button id="close-sources" class="x" aria-label="Close">×</button></div>
+    <div id="sources-body"></div>
+  </aside>
+</div>
+
+<dialog id="paste-dialog">
+  <form method="dialog" id="paste-form">
+    <h3>Paste a job posting</h3>
+    <input id="paste-label" placeholder="Title / company (optional)" maxlength="70">
+    <textarea id="paste-text" rows="12" placeholder="Paste the full job description…"></textarea>
+    <div class="row end"><button class="btn ghost" value="cancel">Cancel</button><button class="btn primary" value="ok">Add posting</button></div>
+  </form>
+</dialog>
+<script src="/static/app.js"></script>
+</body>
+</html>

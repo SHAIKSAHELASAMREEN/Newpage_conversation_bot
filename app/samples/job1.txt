@@ -1,0 +1,25 @@
+Senior Backend Engineer, Platform — Northwind Cloud
+
+ABOUT THE ROLE
+Northwind Cloud runs a multi-tenant data platform used by 2,000 businesses. You will own core backend services on the platform team.
+
+RESPONSIBILITIES
+- Design and operate high-throughput Python services backed by PostgreSQL and Kafka.
+- Drive performance and reliability work: capacity planning, SLOs, incident response.
+- Contribute to our Kubernetes-based deployment platform and infrastructure-as-code (Terraform).
+- Mentor engineers and raise the bar on code review and testing.
+
+REQUIREMENTS
+- 5+ years of professional backend engineering experience.
+- Strong Python; experience with FastAPI or similar frameworks.
+- Deep PostgreSQL knowledge, including query tuning and indexing.
+- Production experience with Kubernetes and a major cloud (AWS preferred).
+- Experience with event streaming (Kafka or similar).
+
+NICE TO HAVE
+- Experience with Go.
+- Prior on-call leadership.
+- Exposure to ML or search systems.
+
+BENEFITS
+Hybrid work, learning budget, 25 days paid leave.

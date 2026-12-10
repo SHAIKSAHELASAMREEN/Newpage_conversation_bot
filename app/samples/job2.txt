@@ -1,0 +1,24 @@
+Machine Learning Engineer (LLM Applications) — Aster Health
+
+ABOUT US
+Aster Health builds clinical documentation tools. Our small applied-AI team ships retrieval-augmented assistants used by clinicians.
+
+WHAT YOU'LL DO
+- Build and evaluate retrieval-augmented generation (RAG) pipelines: chunking, embeddings, hybrid retrieval, re-ranking.
+- Design offline evaluation sets and monitor answer quality, groundedness and hallucination rates in production.
+- Fine-tune and prompt LLMs; own prompt versioning and guardrails.
+- Partner with clinicians and product to turn feedback into measurable improvements.
+
+REQUIREMENTS
+- 3+ years of software engineering; at least 1 year building LLM or search-based applications.
+- Strong Python and experience with vector databases (pgvector, Pinecone, Weaviate or similar).
+- Experience designing evaluation methodology for ML or NLP systems.
+- Experience deploying on GCP (Vertex AI) is required.
+- Comfortable with PyTorch for fine-tuning experiments.
+
+PREFERRED QUALIFICATIONS
+- Healthcare or regulated-industry experience (HIPAA).
+- Publications or open-source work in NLP.
+
+BENEFITS
+Fully remote within India. Equity. Health insurance.

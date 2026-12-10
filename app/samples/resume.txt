@@ -1,0 +1,33 @@
+Priya Raman
+Backend & Data Engineer · Pune, India · priya.raman@example.com
+
+SUMMARY
+Backend engineer with 5 years of experience building data-intensive services in Python. Strongest in API design, PostgreSQL performance and event-driven pipelines. Recently moved into applied LLM work (retrieval, evaluation) and wants to do more of it.
+
+EXPERIENCE
+
+Software Engineer II — Lumen Retail Systems (Mar 2022 – Present)
+- Own the order-events service (Python, FastAPI, PostgreSQL, Kafka) handling ~4M events/day; cut p95 latency from 900 ms to 210 ms by redesigning indexes and batching writes.
+- Led migration of 12 services from EC2 to Kubernetes on AWS EKS; wrote Helm charts and Terraform modules adopted by three other teams.
+- Built an internal support-search tool using embeddings and pgvector; deflected roughly 18% of tier-1 tickets in a 6-week pilot.
+- Mentored two junior engineers; ran the team's on-call rotation and post-incident reviews.
+
+Software Engineer — Brightpath Analytics (Jul 2019 – Feb 2022)
+- Built ETL pipelines in Python and Airflow loading 200 GB/day into Redshift.
+- Implemented REST APIs in Flask for a customer-facing reporting dashboard (React front end maintained by another team).
+- Introduced pytest-based integration tests and CI with GitHub Actions, raising coverage from 31% to 78%.
+
+SKILLS
+Languages: Python, SQL, some Go, basic TypeScript
+Frameworks and tools: FastAPI, Flask, Airflow, Kafka, Docker, Kubernetes, Helm, Terraform, GitHub Actions
+Data: PostgreSQL, Redshift, Redis, pgvector
+Cloud: AWS (EKS, S3, RDS, SQS); no production GCP or Azure experience
+
+PROJECTS
+Resume-to-JD matcher (personal): Python CLI using sentence embeddings to rank job postings against a resume; wrote a small evaluation set of 40 labelled pairs.
+
+EDUCATION
+B.E. Computer Engineering, Savitribai Phule Pune University, 2019
+
+CERTIFICATIONS
+AWS Certified Solutions Architect – Associate (2023)

@@ -1,0 +1,17 @@
+Frontend Engineer — Pixelbloom Studio
+
+THE ROLE
+We are a design-led product studio looking for a Frontend Engineer to craft fast, accessible interfaces for consumer apps.
+
+REQUIREMENTS
+- 4+ years building production UIs with React and TypeScript.
+- Deep understanding of CSS, accessibility (WCAG) and design systems.
+- Experience with performance profiling in the browser, Core Web Vitals and Next.js.
+- Comfortable collaborating closely with designers on prototypes.
+
+NICE TO HAVE
+- Experience with animation libraries and WebGL.
+- Some Node.js backend work.
+
+BENEFITS
+Studio in Bengaluru, flexible hours, conference budget.
